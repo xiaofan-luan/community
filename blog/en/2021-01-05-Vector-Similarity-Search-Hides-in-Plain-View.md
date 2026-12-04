@@ -6,7 +6,7 @@ date: 2021-01-05 03:40:20.821+00
 desc: Discover what vector similarity search is, its various applications, and the public resources making artificial intelligence more accessible than ever.
 cover: assets.zilliz.com/plainview_703d8497ca.jpg
 tag: Engineering
-origin: zilliz.com/blog/Vector-Similarity-Search-Hides-in-Plain-View
+canonicalUrl: https://zilliz.com/blog/Vector-Similarity-Search-Hides-in-Plain-View
 ---
 
 # Vector Similarity Search Hides in Plain View
@@ -44,7 +44,7 @@ Vector similarity search has applications spanning a wide variety of artificial 
 
 **E-commerce:** Vector similarity search has broad applicability in e-commerce, including reverse image search engines that allow shoppers to search for products using an image captured on their smartphone or found online. Additionally, personalized recommendations based on user behavior, interests, purchase history, and more can be served by specialized recommender systems that rely on vector search.
 
-**Physical & Cyber Security:** Video AI is just one of many applications for vector similarity search in the security field. Other scenarios include facial recognition, behavior tracing, identity authentication, intelligent access control, and more. Additionally, vector similarity search plays an important role in thwarting increasingly common and [sophisticated cyberattacks](https://www.wsj.com/articles/hack-suggests-new-scope-sophistication-for-cyberattacks-11608251360). For example, [code similarity search](https://medium.com/gsi-technology/application-of-ai-to-cybersecurity-part-3-19659bdb3422) can be used to identify security risks by comparing a piece of software to a database of known vulnerabilities or malware.
+**Physical & Cyber Security:** Video AI is just one of many applications for vector similarity search in the security field. Other scenarios include facial recognition, behavior tracing, identity authentication, intelligent access control, and more. Additionally, vector similarity search plays an important role in thwarting increasingly common and sophisticated cyberattacks. For example, [code similarity search](https://medium.com/gsi-technology/application-of-ai-to-cybersecurity-part-3-19659bdb3422) can be used to identify security risks by comparing a piece of software to a database of known vulnerabilities or malware.
 
 **Recommendation Engines:** Recommendation engines are systems that use machine learning and data analysis to suggest products, services, content, and information to users. User behavior, the behavior of similar users, and other data is processed using deep learning methods to generate recommendations. With enough data, algorithms can be trained to understand relationships between entities and invent ways to represent them autonomously. Recommendation systems have broad applicability and are something people already interact with every day, including content recommendations on Netflix, shopping recommendations on Amazon, and news feeds on Facebook.
 
@@ -82,6 +82,7 @@ Although this list is by no means exhaustive, it is a good starting point for di
 
 ## To learn more about vector similarity search, check out the following resources:
 
-- [Thanks to Milvus, Anyone Can Build a Search Engine for 1+ Billion Images](https://zilliz.com/blog/Thanks-to-Milvus-Anyone-Can-Build-a-Vector-Database-for-1-Billion-Images)
-- [Milvus Was Built for Massive-Scale (Think Trillion) Vector Similarity Search](https://zilliz.com/blog/Milvus-Was-Built-for-Massive-Scale-Think-Trillion-Vector-Similarity-Search)
+- [Thanks to Milvus, Anyone Can Build a Search Engine for 1+ Billion Images](https://milvus.io/blog/Thanks-to-Milvus-Anyone-Can-Build-a-Vector-Database-for-1-Billion-Images.md)
+- [Milvus Was Built for Massive-Scale (Think Trillion) Vector Similarity Search](https://milvus.io/blog/Milvus-Was-Built-for-Massive-Scale-Think-Trillion-Vector-Similarity-Search.md)
 - [Accelerating Similarity Search on Really Big Data with Vector Indexing](https://zilliz.com/blog/Accelerating-Similarity-Search-on-Really-Big-Data-with-Vector-Indexing)
+- [Accelerating Similarity Search on Really Big Data with Vector Indexing (Part II)](https://zilliz.com/learn/index-overview-part-2)

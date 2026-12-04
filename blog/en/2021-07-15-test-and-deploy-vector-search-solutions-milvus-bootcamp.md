@@ -6,36 +6,12 @@ date: 2021-07-15 03:05:45.742+00
 desc: Build, test, and customize vector similarity search solutions with Milvus, an open-source vector database.
 cover: assets.zilliz.com/cover_80db9ee49c.png
 tag: Engineering
-origin: zilliz.com/blog/test-and-deploy-vector-search-solutions-milvus-bootcamp
+canonicalUrl: https://zilliz.com/blog/test-and-deploy-vector-search-solutions-milvus-bootcamp
 ---
 
 # Quickly Test and Deploy Vector Search Solutions with the Milvus 2.0 Bootcamp
 
-With the release of Milvus 2.0, the team has revamped the Milvus [bootcamp](https://github.com/milvus-io/bootcamp). The new and improved bootcamp offers updated guides and easier to follow code examples for a variety of use cases and deployments. Additionally, this new version is updated for [Milvus 2.0](https://zilliz.com/blog/milvus2.0-redefining-vector-database), a reimagined version of the world's most advanced vector databse.
-<br/>
-
-Jump to:
-
-- [Quickly Test and Deploy Vector Search Solutions with the Milvus 2.0 Bootcamp](#quickly-test-and-deploy-vector-search-solutions-with-the-milvus-20-bootcamp)
-  - [Stress test your system against 1M and 100M dataset benchmarks](#stress-test-your-system-against-1m-and-100m-dataset-benchmarks)
-  - [Explore and build popular vector similarity search solutions](#explore-and-build-popular-vector-similarity-search-solutions)
-  - [Quickly deploy a fully built application on any system](#quickly-deploy-a-fully-built-application-on-any-system)
-  - [Use scenario specific notebooks to easily deploy pre-configured applications](#use-scenario-specific-notebooks-to-easily-deploy-pre-configured-applications)
-  - [Image similarity search notebook example](#image-similarity-search-notebook-example)
-    - [Step 1: Download required packages](#step-1-download-required-packages)
-    - [Step 2: Server startup](#step-2-server-startup)
-    - [Step 3: Download project data](#step-3-download-project-data)
-    - [Step 4: Connect to the servers](#step-4-connect-to-the-servers)
-    - [Step 5: Create a collection](#step-5-create-a-collection)
-    - [Step 6: Build an index for the collection](#step-6-build-an-index-for-the-collection)
-    - [Step 7: Set up model and data loader](#step-7-set-up-model-and-data-loader)
-    - [Step 8: Insert vectors into the collection](#step-8-insert-vectors-into-the-collection)
-    - [Step 9: Conduct a vector similarity search](#step-9-conduct-a-vector-similarity-search)
-    - [Step 10: Image search results](#step-10--image-search-results)
-  - [Learn how to deploy Milvus in different enviroments](#learn-how-to-deploy-milvus-in-different-enviroments)
-  - [Don't be a stranger](#dont-be-a-stranger)
-
-<br/>
+With the release of Milvus 2.0, the team has revamped the Milvus [bootcamp](https://github.com/milvus-io/bootcamp). The new and improved bootcamp offers updated guides and easier to follow code examples for a variety of use cases and deployments. Additionally, this new version is updated for [Milvus 2.0](https://milvus.io/blog/milvus2.0-redefining-vector-database.md), a reimagined version of the world's most advanced vector databse.
 
 ### Stress test your system against 1M and 100M dataset benchmarks
 
@@ -72,7 +48,7 @@ The notebooks contain a simple example of deploying Milvus to solve the problem 
 
 Image similarity search is one of the core ideas behind many different technologies, including autonomous cars recognizing objects. This example explains how to easily build computer vision programs with Milvus.
 
-This [notebook](https://github.com/milvus-io/bootcamp/blob/master/solutions/reverse_image_search/reverse_image_search.ipynb) revolves around three things:
+This notebookrevolves around three things:
 
 - Milvus server
 - Redis server (for metadata storage)
@@ -88,7 +64,7 @@ pip install -r requirements.txt
 
 #### Step 2: Server startup
 
-After the packages are installed, start the servers and ensure both are running properly. Be sure to follow the correct instructions for starting the [Milvus](https://milvus.io/docs/v2.0.0/install_standalone-docker.md) and [Redis](https://hub.docker.com/_/redis) servers.
+After the packages are installed, start the servers and ensure both are running properly. Be sure to follow the correct instructions for starting the [Milvus](https://milvus.io/docs/v2.0.x/install_standalone-docker.md) and [Redis](https://hub.docker.com/_/redis) servers.
 
 #### Step 3: Download project data
 
@@ -111,7 +87,7 @@ red = redis.Redis(host = '127.0.0.1', port=6379, db=0)
 
 #### Step 5: Create a collection
 
-After starting the servers, create a collection in Milvus for storing all the vectors. In this example, the dimension size is set to 512, the size of the resnet-18 output, and the similarity metric is set to the Euclidean distance (L2). Milvus supports a variety of different [similarity metrics](https://milvus.io/docs/metric.md#floating).
+After starting the servers, create a collection in Milvus for storing all the vectors. In this example, the dimension size is set to 512, the size of the resnet-18 output, and the similarity metric is set to the Euclidean distance (L2). Milvus supports a variety of different [similarity metrics](https://milvus.io/docs/v2.0.x/metric.md).
 
 ```
 collection_name = "image_similarity_search"
@@ -126,7 +102,7 @@ collection = Collection(name=collection_name, schema=default_schema)
 
 #### Step 6: Build an index for the collection
 
-Once the collection is made, build an index for it. In this case, the IVF_SQ8 index is used. This index requires the 'nlist' parameter, which tells Milvus how many clusters to make within each datafile (segment). Different [indices](https://milvus.io/docs/index.md#CPU) require different parameters.
+Once the collection is made, build an index for it. In this case, the IVF_SQ8 index is used. This index requires the 'nlist' parameter, which tells Milvus how many clusters to make within each datafile (segment). Different [indices](https://milvus.io/docs/v2.0.x/index.md) require different parameters.
 
 ```
 default_index = {"index_type": "IVF_SQ8", "params": {"nlist": 2048}, "metric_type": "L2"}
@@ -231,4 +207,4 @@ The [deployments section](https://github.com/milvus-io/bootcamp/tree/master/depl
 
 - Read our our [blog](https://zilliz.com/blog).
 - Interact with our open-source community on [Slack](https://join.slack.com/t/milvusio/shared_invite/zt-e0u4qu3k-bI2GDNys3ZqX1YCJ9OM~GQ).
-- Use or contribute to Milvus, the world’s most popular vector database, on [Github](http://page/).
+- Use or contribute to Milvus, the world’s most popular vector database, on [Github](https://github.com/milvus-io/milvus).

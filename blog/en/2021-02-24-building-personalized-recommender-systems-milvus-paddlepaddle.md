@@ -6,7 +6,7 @@ date: 2021-02-24 23:12:34.209+00
 desc: How to build a deep learning powered recommender system
 cover: assets.zilliz.com/header_e6c4a8aee6.jpg
 tag: Scenarios
-origin: zilliz.com/blog/building-personalized-recommender-systems-milvus-paddlepaddle
+canonicalUrl: https://zilliz.com/blog/building-personalized-recommender-systems-milvus-paddlepaddle
 ---
   
 # Building Personalized Recommender Systems with Milvus and PaddlePaddle
@@ -119,7 +119,7 @@ Milvus [5] vector similarity search engine is compatible with various deep learn
 2. ml-1m-README: http://files.grouplens.org/datasets/movielens/ml-1m-README.txt
 3. Fusion Recommendation Model by PaddlePaddle: https://www.paddlepaddle.org.cn/documentation/docs/zh/beginners_guide/basics/recommender_system/index.html#id7
 4. Bootcamp: https://github.com/milvus-io/bootcamp/tree/master/solutions/recommendation_system
-5. Milvus: https://milvus.io/en/ 
+5. Milvus: https://milvus.io/
 
 
   

@@ -6,7 +6,7 @@ date: 2020-11-10 22:15:39.156+00
 desc: Discover how Milvus performs on AVX-512 vs. AVX2 using a variety of different vector indexes.
 cover: assets.zilliz.com/header_milvus_performance_avx_512_vs_avx2_2c9f14ef96.png
 tag: Engineering
-origin: zilliz.com/blog/milvus-performance-AVX-512-vs-AVX2
+canonicalUrl: https://zilliz.com/blog/milvus-performance-AVX-512-vs-AVX2
 ---
   
 # Milvus performance on AVX-512 vs. AVX2
@@ -18,7 +18,7 @@ Advanced Vector Extensions (AVX) are an instruction set for microprocessors that
 
 AVX introduced a new coding scheme, new features, and new instructions. AVX2 expands most integer operations to 256 bits and introduces fused multiply-accumulate (FMA) operations. AVX-512 expands AVX to 512-bit operations using a new enhanced vector extension (EVEX) prefix encoding.
 
-[Milvus](https://milvus.io/docs/overview.md) is an open-source vector database designed for similarity search and artificial intelligence (AI) applications. The platform supports the AVX-512 instruction set, meaning it can be used with all CPUs that include the AVX-512 instructions. Milvus has broad applications spanning recommender systems, computer vision, natural language processing (NLP) and more. This article presents performance results and analysis of a Milvus vector database on AVX-512 and AVX2.
+[Milvus](https://milvus.io/docs) is an open-source vector database designed for similarity search and artificial intelligence (AI) applications. The platform supports the AVX-512 instruction set, meaning it can be used with all CPUs that include the AVX-512 instructions. Milvus has broad applications spanning recommender systems, computer vision, natural language processing (NLP) and more. This article presents performance results and analysis of a Milvus vector database on AVX-512 and AVX2.
 
 ## Milvus performance on AVX-512 vs. AVX2
 ### System configuration
@@ -39,7 +39,7 @@ Note: `nlist` is the indexing parameter to create from the client; `nprobe` the 
 These tests use the [SIFT10M dataset](https://archive.ics.uci.edu/ml/datasets/SIFT10M), which contains one million 128-dimensional vectors and is often used for analyzing the performance of corresponding nearest-neighbor search methods. The top-1 search time for nq = [1, 10, 100, 500, 1000] will be compared between the two instruction sets.
 
 ### Results by vector index type
-[Vector indexes](https://zilliz.com/blog/Accelerating-Similarity-Search-on-Really-Big-Data-with-Vector-Indexing) are time- and space-efficient data structures built on the vector field of a collection using various mathematical models. Vector indexing allows large datasets to be searched efficiently when trying to identify similar vectors to an input vector. Due to the time consuming nature of accurate retrieval, most of the index types [supported by Milvus](https://milvus.io/docs/v2.0.0/index.md#CPU) use approximate nearest neighbor (ANN) search.
+[Vector indexes](https://zilliz.com/blog/Accelerating-Similarity-Search-on-Really-Big-Data-with-Vector-Indexing) are time- and space-efficient data structures built on the vector field of a collection using various mathematical models. Vector indexing allows large datasets to be searched efficiently when trying to identify similar vectors to an input vector. Due to the time consuming nature of accurate retrieval, most of the index types [supported by Milvus](https://milvus.io/docs/v2.0.x/index.md#CPU) use approximate nearest neighbor (ANN) search.
 
 For these tests, three indexes were used with AVX-512 and AVX2: IVF_FLAT, IVF_SQ8, and HNSW.
 

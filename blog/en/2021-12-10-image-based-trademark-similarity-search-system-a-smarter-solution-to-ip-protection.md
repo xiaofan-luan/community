@@ -25,12 +25,12 @@ With the ever-increasing awareness of brand culture, companies are keeping a clo
 - Design infringement
 - Cybersquatting
 
-The aforementioned dispute between Apple and Woolworths is mainly over trademark infringement, precisely the similarity between the trademark images of the two entities. To refrain from becoming another Woolworths, an exhaustive trademark similarity search is a crucial step for applicants both prior to the filing as well as during the review of trademark applications. The most common resort is through a search on the [United States Patent and Trademark Office (USPTO) database](https://tmsearch.uspto.gov/bin/gate.exe?f=login&p_lang=english&p_d=trmk) that contains all of the active and inactive trademark registrations and applications. Despite the not so charming UI, this search process is also deeply [flawed](https://doi.org/10.1007/978-3-319-92270-6_27. ) by its text-based nature as it relies on words and Trademark Design codes (which are hand annotated labels of design features) to search for images.
+The aforementioned dispute between Apple and Woolworths is mainly over trademark infringement, precisely the similarity between the trademark images of the two entities. To refrain from becoming another Woolworths, an exhaustive trademark similarity search is a crucial step for applicants both prior to the filing as well as during the review of trademark applications. The most common resort is through a search on the [United States Patent and Trademark Office (USPTO) database](https://tmsearch.uspto.gov/search/search-information) that contains all of the active and inactive trademark registrations and applications. Despite the not so charming UI, this search process is also deeply flawed by its text-based nature as it relies on words and Trademark Design codes (which are hand annotated labels of design features) to search for images.
 
 ![8.png](https://assets.zilliz.com/image_8_b2fff6ca11.png "The text-based trademark search options offered by the Trademark Electronic Search System (TESS).")
 
 
-This article thereby intends to showcase how to build an efficient image-based trademark similarity search system using [Milvus](http://milvus.io), an open-source vector database.
+This article thereby intends to showcase how to build an efficient image-based trademark similarity search system using [Milvus](https://milvus.io), an open-source vector database.
 
 ## A vector similarity search system for trademarks
 
@@ -66,7 +66,7 @@ Milvus is a cloud-native database featuring high scalability and elasticity. Als
 
 When inserting the logo vectors, you can create collections in Milvus for different types of logo vectors according to the [International (Nice) Classification of Goods and Services](https://en.wikipedia.org/wiki/International_(Nice)_Classification_of_Goods_and_Services), a system of classifying goods and services for registering trademarks. For example, you can insert a group of vectors of clothing brand logos into a collection named "clothing" in Milvus and insert another group of vectors of technological brand logos into a different collection named "technology". By doing so, you can greatly increase the efficiency and speed of your vector similarity search.
 
-Milvus not only supports multiple indexes for vector similarity search, but also provides rich APIs and tools to facilitate DevOps. The following diagram is an illustration of the [Milvus architecture](https://milvus.io/docs/v2.0.0/architecture_overview.md). You can learn more about Milvus by reading its [introduction](https://milvus.io/docs/v2.0.0/overview.md).
+Milvus not only supports multiple indexes for vector similarity search, but also provides rich APIs and tools to facilitate DevOps. The following diagram is an illustration of the [Milvus architecture](https://milvus.io/docs/v2.0.x/architecture_overview.md). You can learn more about Milvus by reading its [introduction](https://milvus.io/docs/v2.0.x/overview.md).
 
 ![11.png](https://assets.zilliz.com/milvus_architecture_ea45a5ab53.png "The Milvus architecture.")
 
@@ -74,12 +74,11 @@ Milvus not only supports multiple indexes for vector similarity search, but also
 ## Looking for more resources?
 
 - Build more vector similarity search systems for other application scenarios with Milvus:
-  - [What Is It? Who Is She? Milvus Helps Analyze Videos Intelligently](https://milvus.io/blog/2021-10-10-milvus-helps-analys-vedios.md?page=1#all)
-  - [DNA Sequence Classification based on Milvus](https://milvus.io/blog/dna-sequence-classification-based-on-milvus.md?page=2#all)
-  - [Audio Retrieval Based on Milvus](https://milvus.io/blog/audio-retrieval-based-on-milvus.md?page=2#all)
-  - [4 Steps to Building a Video Search System](https://milvus.io/blog/building-video-search-system-with-milvus.md?page=6#all)
-  - [Building an Intelligent QA System with NLP and Milvus](https://milvus.io/blog/building-intelligent-chatbot-with-nlp-and-milvus.md?page=6#all)
-  - [Accelerating New Drug Discovery](https://milvus.io/blog/molecular-structure-similarity-with-milvus.md?page=7#all)
+  - [DNA Sequence Classification based on Milvus](https://milvus.io/blog/dna-sequence-classification-based-on-milvus.md)
+  - [Audio Retrieval Based on Milvus](https://milvus.io/blog/audio-retrieval-based-on-milvus.md)
+  - [4 Steps to Building a Video Search System](https://milvus.io/blog/building-video-search-system-with-milvus.md)
+  - [Building an Intelligent QA System with NLP and Milvus](https://milvus.io/blog/building-intelligent-chatbot-with-nlp-and-milvus.md)
+  - [Accelerating New Drug Discovery](https://milvus.io/blog/molecular-structure-similarity-with-milvus.md)
 
 - Engage with our open-source community:
   - Find or contribute to Milvus on [GitHub](https://bit.ly/307b7jC).

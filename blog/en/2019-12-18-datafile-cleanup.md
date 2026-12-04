@@ -3,7 +3,7 @@ id: 2019-12-18-datafile-cleanup.md
 title: Improvements of the Data File Cleanup Mechanism
 author: Yihua Mo
 date: 2019-12-18
-desc:
+desc: We improved the file delete strategy to fix the query operation related issues. 
 
 cover:
 tag: Engineering
@@ -46,5 +46,5 @@ As for internal implementation, reference counting, which is familiar to softwar
 ## Related blogs
 
 - [Managing Data in Massive-Scale Vector Search Engine](2019-11-08-data-management.md)
-- [Milvus Metadata Management (1): How to View Metadata](2019-12-24-view-metadata.md)
+- [Milvus Metadata Management (1): How to View Metadata](https://milvus.io/blog/managing-metadata-in-milvus-1.md)
 - [Milvus Metadata Management (2): Fields in the Metadata Table](2019-12-27-meta-table.md)

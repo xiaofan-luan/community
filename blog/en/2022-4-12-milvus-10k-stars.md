@@ -4,13 +4,13 @@ title: A Small Step for Milvus - 10,000 Stars
 author: The Milvus Community
 date: 2022-04-12
 desc: We recently hit an incredible milestone in the journey of vector database - over 10K stars on the GitHub repo of Milvus.
-cover: assets.zilliz.com/1_c1b02d6ab8.png
+cover: assets.zilliz.com/20220516_163732_d40acac221.png
 tag: News
 tags: Data science, Database, Technology, Artificial Intelligence, Vector Management
-canonicalUrl: http://milvus.io/blog/2022-4-12-milvus-10k-stars.md
+canonicalUrl: https://milvus.io/blog/2022-4-12-milvus-10k-stars.md
 ---
 
-![Cover image](https://assets.zilliz.com/1_c1b02d6ab8.png "Milvus reached 10K stars on GitHub.")
+![Cover image](https://assets.zilliz.com/20220516_163732_d40acac221.png "Milvus reached 10K stars on GitHub.")
 
 We recently hit an incredible milestone in the journey of vector database - over 10K stars on the [GitHub repo of Milvus](https://github.com/milvus-io/milvus). Thanks to each and every one of you who has supported us by giving us a star ⭐️.
 
@@ -28,7 +28,7 @@ There are many [brilliant projects](https://github.com/milvus-io/milvus) that la
 We are also incredibly grateful to our awesome community, who has helped open an exciting chapter for this new type of database. Before we look forward, we want to take a moment to reflect on this journey, gaze at our milestones and acknowledge and thank our developers:
 
 - We joined LF AI & Data Foundation at [incubation](https://lfaidata.foundation/blog/2020/04/02/milvus-joins-lf-ai-as-new-incubation-project/) level, finding our home alongside many other great open source AI and data projects. Now Milvus is already a [graduation project](https://lfaidata.foundation/blog/2021/06/23/lf-ai-data-foundation-announces-graduation-of-milvus-project/). 
-- We delivered two major releases: [Milvus 1.0](https://milvus.io/docs/v1.0.0/announcement.md) and [Milvus 2.0](https://milvus.io/docs/v2.0.0/comparison.md). 
+- We delivered two major releases: [Milvus 1.0](https://milvus.io/docs/v1.0.0/announcement.md) and [Milvus 2.0](https://milvus.io/docs/v2.0.x/comparison.md). 
 - A SIGMOD paper was published: [Milvus: A Purpose-Built Vector Data Management System](https://dl.acm.org/doi/abs/10.1145/3448016.3457550).
 - Currently, we have more than 10,000 community members and over 220 contributors worldwide. 
 - There are over [1000 enterprise users](https://milvus.io/) who adopted Milvus. Among them, there are many industry leaders. 

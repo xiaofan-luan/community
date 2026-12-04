@@ -6,7 +6,7 @@ date: 2020-11-11 07:13:02.135+00
 desc: AI and open-source software make it possible to build a reverse image search engine with just one server and 10 lines of code. Search 1+ billion images in real time and more with Milvus, an open-source vector data management platform.
 cover: assets.zilliz.com/build_search_9299109ca7.jpg
 tag: Scenarios
-origin: zilliz.com/blog/Thanks-to-Milvus-Anyone-Can-Build-a-Vector-Database-for-1-Billion-Images
+canonicalUrl: https://zilliz.com/blog/Thanks-to-Milvus-Anyone-Can-Build-a-Vector-Database-for-1-Billion-Images
 ---
 
 # Thanks to Milvus, Anyone Can Build a Vector Database for 1+ Billion Images
@@ -89,5 +89,5 @@ If you would like to learn more about Milvus visit our [website](https://milvus.
 
 Want more information about building an image search system? Check out this case study:
 
-- [The Journey to Optimizing Billion-scale Image Search (1/2)](https://dzone.com/articles/the-journey-to-optimize-billion-scale-image-search)
+- [The Journey to Optimizing Billion-scale Image Search (1/2)](https://medium.com/vector-database/the-journey-to-optimize-billion-scale-image-search-part-1-a270c519246d)
 - [The Journey to Optimizing Billion-scale Image Search (2/2)](https://medium.com/unstructured-data-service/the-journey-to-optimizing-billion-scale-image-search-2-2-572a36d5d0d)

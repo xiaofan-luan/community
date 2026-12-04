@@ -25,7 +25,7 @@ In this post, we’d like to invite you to celebrate our achievements together a
 
 During Hacktoberfest this year, the Milvus project repositories saw **44 pull requests merged**! This is a huge accomplishment on all sides. Good job, everyone! 🎉
 
-[parthiv11](https://github.com/parthiv11), [joremysh](https://github.com/joremysh), [noviicee](https://github.com/noviicee), [Biki-das](https://github.com/Biki-das), [Nadyamilona](https://github.com/Nadyamilona), [ashish4arora](https://github.com/ashish4arora), [Dhruvacube](https://github.com/Dhruvacube), [iamartyaa](https://github.com/iamartyaa), [RafaelDSS](https://github.com/RafaelDSS), [kartikcho](https://github.com/kartikcho), [GuyKh](https://github.com/GuyKh), [Deep1Shikha](https://github.com/Deep1Shikha), [shreemaan-abhishek](https://github.com/shreemaan-abhishek), [daniel-shuy](https://github.com/daniel-shuy), [Hard-Coder05](https://github.com/Hard-Coder05), [sapora1](https://github.com/sapora1), [Rutam21](https://github.com/Rutam21), [idivyanshbansal](https://github.com/idivyanshbansal), [Mihir501](https://github.com/Mihir501), [YushChaudhary](https://github.com/YushChaudhary), [sreyan-ghosh](https://github.com/sreyan-ghosh), [chiaramistro](https://github.com/chiaramistro), [appledora](https://github.com/appledora), [luisAzcuaga](https://github.com/luisAzcuaga), [matteomessmer](https://github.com/matteomessmer), [Nadyamilona](https://github.com/Nadyamilona), [Tititesouris](https://github.com/Tititesouris), [amusfq](https://github.com/amusfq), [matrixji](https://github.com/matrixji) & [generalZman](https://github.com/generalZman)
+[parthiv11](https://github.com/parthiv11), [joremysh](https://github.com/joremysh), [noviicee](https://github.com/noviicee), [Biki-das](https://github.com/Biki-das), [Nadyamilona](https://github.com/Nadyamilona), [ashish4arora](https://github.com/ashish4arora), [Dhruvacube](https://github.com/Dhruvacube), [iamartyaa](https://github.com/iamartyaa), [RafaelDSS](https://github.com/RafaelDSS), [kartikcho](https://github.com/kartikcho), [GuyKh](https://github.com/GuyKh), [Deep1Shikha](https://github.com/Deep1Shikha), [shreemaan-abhishek](https://github.com/shreemaan-abhishek), [daniel-shuy](https://github.com/daniel-shuy), [Hard-Coder05](https://github.com/Hard-Coder05), [sapora1](https://github.com/sapora1), [Rutam21](https://github.com/Rutam21), [idivyanshbansal](https://github.com/idivyanshbansal), [Mihir501](https://github.com/Mihir501), [YushChaudhary](https://github.com/Ayushchaudhary-Github), [sreyan-ghosh](https://github.com/sreyan-ghosh), [chiaramistro](https://github.com/chiaramistro), [appledora](https://github.com/appledora), [luisAzcuaga](https://github.com/luisAzcuaga), [matteomessmer](https://github.com/matteomessmer), [Nadyamilona](https://github.com/Nadyamilona), [Tititesouris](https://github.com/Tititesouris), [amusfq](https://github.com/amusfq), [matrixji](https://github.com/matrixji) & [generalZman](https://github.com/zamanmub)
 
 
 
@@ -56,7 +56,7 @@ During Hacktoberfest this year, the Milvus project repositories saw **44 pull re
 
 **🚀  Bootcamp**
 
-- [Enhancement Jupyter Notebook tutorial for image hash search ](https://github.com/milvus-io/bootcamp/pull/858)by [generalZman](https://github.com/generalZman)
+- [Enhancement Jupyter Notebook tutorial for image hash search ](https://github.com/milvus-io/bootcamp/pull/858)by [generalZman](https://github.com/zamanmub)
 - [fix the TOPK bug of reverse_image_search](https://github.com/milvus-io/bootcamp/pull/792) by [RafaelDSS](https://github.com/RafaelDSS)
 
 
@@ -81,7 +81,7 @@ You are more than welcome to share your experience of Milvus Hacktoberfest 2021 
 
 ### **👩‍💻** **Code & Documentation**
 
-If you have limited knowledge of Milvus, you can get familiar with how the community works first by contributing to [pymilvus](https://github.com/milvus-io/pymilvus/labels/Hacktoberfest) or [docs](https://github.com/milvus-io/milvus-docs) repos. You can also look for tags such as **#goodfirstissue** or **#helpwanted**. 
+If you have limited knowledge of Milvus, you can get familiar with how the community works first by contributing to [pymilvus](https://github.com/milvus-io/pymilvus) or [docs](https://github.com/milvus-io/milvus-docs) repos. You can also look for tags such as **#goodfirstissue** or **#helpwanted**. 
 
 ![img](https://assets.zilliz.com/h4_f18c9b6c2c.png "Good first issue.")
 

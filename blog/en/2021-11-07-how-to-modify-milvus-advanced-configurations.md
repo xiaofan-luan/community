@@ -4,7 +4,7 @@ title: How to Modify Milvus Advanced Configurations
 author: Zilliz
 date: 2021-11-08
 desc: How to modify the configuration of Milvus deployed on Kubernetes
-cover: assets.zilliz.com/Modify_configurations_f9162c5670.png
+cover: assets.zilliz.com/modify_4d93b9da3a.png
 tag: Engineering
 ---
 
@@ -12,7 +12,8 @@ tag: Engineering
 
 ## Background
 
-While using Milvus vector database, you will need to modify the default configuration to satisfy the requirements of different scenarios. Previously, a Milvus user shared on [How to Modify the Configuration of Milvus Deployed Using Docker Compose](https://zilliz.com/blog/apply-configuration-changes-on-milvus-2). And in this article, I would like to share with you on how to modify the configuration of Milvus deployed on Kubernetes.
+
+While using Milvus vector database, you will need to modify the default configuration to satisfy the requirements of different scenarios. Previously, a Milvus user shared on [How to Modify the Configuration of Milvus Deployed Using Docker Compose](2021-10-22-apply-configuration-changes-on-milvus-2.md). And in this article, I would like to share with you on how to modify the configuration of Milvus deployed on Kubernetes.
 
 ## Modify configuration of Milvus on Kubernetes
 

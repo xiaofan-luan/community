@@ -26,7 +26,7 @@ Check out the details [here](https://discuss.milvus.io/t/join-hacktoberfest-2021
 
 ## Contribute, get noticed & earn swag
 
-![swag](../assets/swag.jpeg "Milvus swags.")
+![swag](https://assets.zilliz.com/swag_cae44023e8.png)
 
 Certainly contributing to open source, or the concept of open source, is in esence an embodiment of altruism, but some cool swag doesn't hurt. We have up for grabs exclusive stickers, t-shirts, keyboards and a drone too! Check out the details on our [forum page](https://discuss.milvus.io/t/join-hacktoberfest-2021-with-us/72#prizes-8).
 
@@ -36,13 +36,13 @@ DigitalOcean also provides swag for participants, check out the rules from the o
 
 * We recently hosted a virtual Q&A call about Hacktoberfest.  You can view the recording [here](https://www.youtube.com/watch?v=cHjSTEHoiF8).
 
-* To participate in the event, we recommend starting on our milvus.io Hacktoberfest page and checking out the ["Quick Start" Guide]( https://milvus.io/hacktoberfest-2021)
+* To participate in the event, we recommend starting on our milvus.io Hacktoberfest page and checking out the ["Quick Start" Guide]( https://hacktoberfest.com/)
 * Check out our [GitHub repo]( https://github.com/milvus-io) (and give us a star)!
 * View our list of curated ["issues"](https://github.com/milvus-io/milvus/issues?q=is%3Aopen+is%3Aissue+label%3AHacktoberfest) for participants that can help you become a rockstar!
 
 ## Helpful links
 
-* [**Milvus x Hactoberfest event page**](https://milvus.io/hacktoberfest-2021)
+* [**Milvus x Hactoberfest event page**](https://hacktoberfest.com/)
 
 * [**Milvus Discussion Forum**](https://discuss.milvus.io/c/hacktoberfest/9) - Join our Milvus forum to stay up-to-date on Milvus releases, interact with other users, and ask questions during the event.
 

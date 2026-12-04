@@ -6,7 +6,7 @@ date: 2020-12-01 21:41:08.582+00
 desc: Recommender systems can generate revenue, reduce costs, and offer a competitive advantage. Learn how to build one for free with open-source tools. 
 cover: assets.zilliz.com/thisisengineering_raeng_z3c_Mj_I6k_P_I_unsplash_2228b9411c.jpg
 tag: Scenarios
-origin: zilliz.com/blog/graph-based-recommendation-system-with-milvus
+canonicalUrl: https://zilliz.com/blog/graph-based-recommendation-system-with-milvus
 ---
   
 # Building a Graph-based Recommendation System with Milvus, PinSage, DGL, and MovieLens Datasets
@@ -39,7 +39,7 @@ In this example, building a graph-based recommendation system from scratch depen
 
 ### Pinsage: A graph convolutional network
 
-[PinSage](https://medium.com/pinterest-engineering/pinsage-a-new-graph-convolutional-neural-network-for-web-scale-recommender-systems-88795a107f48) is a random-walk graph convolutional network capable of learning embeddings for nodes in web-scale graphs containing billions of objects. The network was developed by [Pinterest](Pinterest), an online pinboard company, to offer thematic visual recommendations to its users. 
+[PinSage](https://medium.com/pinterest-engineering/pinsage-a-new-graph-convolutional-neural-network-for-web-scale-recommender-systems-88795a107f48) is a random-walk graph convolutional network capable of learning embeddings for nodes in web-scale graphs containing billions of objects. The network was developed by [Pinterest](https://www.pinterest.com/), an online pinboard company, to offer thematic visual recommendations to its users. 
 
 Pinterest users can "pin" content that interests them to "boards," which are collections of pinned content. With over [478 million](https://business.pinterest.com/audience/) monthly active users (MAU) and over [240 billion](https://newsroom.pinterest.com/en/company) objects saved, the company has an immense amount of user data that it must build new technology to keep up with. 
 

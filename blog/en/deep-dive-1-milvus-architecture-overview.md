@@ -4,13 +4,13 @@ title: Building a Vector Database for Scalable Similarity Search
 author: Xiaofan Luan
 date: 2022-03-14
 desc: The first one in a blog series to take a closer look at the thought process and design principles behind the building of the most popular open-source vector database.
-cover: assets.zilliz.com/Deep_Dive_1_b6587c94a5.png
+cover: assets.zilliz.com/20220705_102717_dd4124dee3.png
 tag: Engineering
 tags: Data science, Database, Technology, Artificial Intelligence, Vector Management
-canonicalUrl: http://milvus.io/blog/deep-dive-1-milvus-architecture-overview.md
+canonicalUrl: https://milvus.io/blog/deep-dive-1-milvus-architecture-overview.md
 ---
 
-![Cover image](https://assets.zilliz.com/Deep_Dive_1_b6587c94a5.png "Building a Vector Database for Scalable Similarity Search")
+![Cover image](https://assets.zilliz.com/20220705_102717_dd4124dee3.png "Building a Vector Database for Scalable Similarity Search")
 
 > This article is written by Xiaofan Luan and transcreated by Angela Ni and Claire Yu.
 
@@ -46,7 +46,7 @@ A scalar is a quantity that is described only in one measurement - magnitude. A 
 
 Since most of the important data have more than one attribute, we can understand these data better if we convert them into vectors. One common way for us to manipulate vector data is to calculate the  distance between vectors using [metrics](https://milvus.io/docs/v2.0.x/metric.md) such as Euclidean distance, inner product, Tanimoto distance, Hamming distance, etc. The closer the distance, the more similar the vectors are. To query a massive vector dataset efficiently, we can organize vector data by building indexes on them. After the dataset is indexed, queries can be routed to clusters, or subsets of data, that are most likely to contain vectors similar to an input query. 
 
-To learn more about the indexes, refer to [Vector Index](https://milvus.io/docs/index.md).
+To learn more about the indexes, refer to [Vector Index](https://milvus.io/docs/v2.0.x/index.md).
 
 ### From vector search engine to vector database
 
@@ -180,12 +180,12 @@ Each segment contains massive amount of entities. An entity in Milvus is equival
 ## About the Deep Dive Series
 
 With the [official announcement of general availability](https://milvus.io/blog/2022-1-25-annoucing-general-availability-of-milvus-2-0.md) of Milvus 2.0, we orchestrated this Milvus Deep Dive blog series to provide an in-depth interpretation of the Milvus architecture and source code. Topics covered in this blog series include:
+
 - [Milvus architecture overview](https://milvus.io/blog/deep-dive-1-milvus-architecture-overview.md)
 - [APIs and Python SDKs](https://milvus.io/blog/deep-dive-2-milvus-sdk-and-api.md)
-- [Data processing](http://milvus.io/blog/deep-dive-3-data-processing.md)
-- Data management
-- Real-time query
-- Scalar execution engine
-- QA system
-- Milvus_Cli and Attu
-- Vector execution engine
+- [Data processing](https://milvus.io/blog/deep-dive-3-data-processing.md)
+- [Data management](https://milvus.io/blog/deep-dive-4-data-insertion-and-data-persistence.md)
+- [Real-time query](https://milvus.io/blog/deep-dive-5-real-time-query.md)
+- [Scalar execution engine](https://milvus.io/blog/deep-dive-7-query-expression.md)
+- [QA system](https://milvus.io/blog/deep-dive-6-oss-qa.md)
+- [Vector execution engine](https://milvus.io/blog/deep-dive-8-knowhere.md)

@@ -1,6 +1,12 @@
 name: Trigger medium publish if new post
 
 on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: 'Branch to run the workflow'
+        required: false
+        default: 'master'
   push:
     paths:
       - "blog/**"
@@ -16,7 +22,7 @@ jobs:
 
       - uses: actions/setup-node@v2
         with:
-          node-version: "14"
+          node-version: "18"
 
       - uses: jitterbit/get-changed-files@v1
         id: added_files
@@ -46,6 +52,8 @@ jobs:
           MEDIUM_PUBLICATION_ID: ${{secrets.MEDIUM_PUBLICATION_ID}}
           MEDIUM_TOKEN: ${{secrets.MEDIUM_TOKEN}}
           FILES: ${{ steps.added_files.outputs.added }}
+          REPOST_SUCCESS_FEISHU_ALERT_URL_TOKEN: ${{secrets.REPOST_SUCCESS_FEISHU_ALERT_URL_TOKEN}}
+          REPOST_FAILURE_FEISHU_ALERT_URL_TOKEN: ${{secrets.REPOST_FAILURE_FEISHU_ALERT_URL_TOKEN}}
         run: |
           mv postMedium.md postMedium.js
           yarn

@@ -3,10 +3,10 @@ id: optimizing-billion-scale-image-search-milvus-part-2.md
 title: The Journey to Optimizing Billion-scale Image Search (2/2)
 author: Rife Wang
 date: 2020-08-11 22:20:27.855+00
-desc: A case study with UPYUN
+desc: A user case of leveraging Milvus to build an image similarity search system for real-world business.
 cover: assets.zilliz.com/header_c73631b1e7.png
 tag: Scenarios
-origin: zilliz.com/blog/optimizing-billion-scale-image-search-milvus-part-2
+canonicalUrl: https://zilliz.com/blog/optimizing-billion-scale-image-search-milvus-part-2
 ---
 
 # The Journey to Optimizing Billion-scale Image Search (2/2)
@@ -77,7 +77,7 @@ In practical terms, image content is often transmitted through the network. Ther
     import io
     from PIL import Image
 
-    # img_bytes: 图片内容 bytes
+    # img_bytes: image content as bytes
     img = Image.open(io.BytesIO(img_bytes))
     img = img.convert('RGB')
 
@@ -133,7 +133,7 @@ The rest of this article will describe specific practices and points to be noted
 
 To use Milvus, your CPU must support the avx2 instruction set. For Linux systems, use the following command to check which instruction sets your CPU supports:
 
-<code>cat /proc/cpuinfo | grep flags</code?
+<code>cat /proc/cpuinfo | grep flags</code>
 
 Then you get something like:
 

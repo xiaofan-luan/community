@@ -1,7 +1,22 @@
 {
+  "scripts": {
+    "translate": "node tools/translate.js"
+  },
+  "type": "module",
   "dependencies": {
-    "axios": "^0.21.1",
+    "axios": "1.8.2",
     "front-matter": "^4.0.2",
     "fs": "^0.0.1-security"
-  }
+  },
+  "devDependencies": {
+    "@zilliz/toolkit": "^0.1.9",
+    "dotenv": "^16.4.5",
+    "gray-matter": "^4.0.3",
+    "highlight.js": "^11.10.0",
+    "jsdom": "^25.0.0",
+    "katex": "^0.16.11",
+    "remarkable": "^2.0.1",
+    "remarkable-katex": "^1.2.1"
+  },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
 }
